@@ -1,0 +1,38 @@
+# Compiled binaries
+Binaries/
+Build/
+
+# Intermediate build files
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# Configuration and logs
+*.suo
+*.user
+*.userprefs
+*.sln.docstates
+*.log
+*.vs/
+.vscode/
+
+# Backup and autosave files
+*.bak
+*.tmp
+*_Backup/*
+*_Autosaves/*
+
+# Unreal specific
+*.xcodeproj
+*.xcworkspace
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# Engine-specific
+.vsconfig
+
+# Ignore Mac OS and Windows junk
+.DS_Store
+Thumbs.db
